@@ -1,0 +1,40 @@
+body{
+    text-align: center;
+    justify-content: center;
+    background-color: #ffe4c4;
+}
+#gavi{
+    height: 60vh;
+    width:62vh;}
+.bhar{
+    height:18vmin;
+    width:18vmin;
+    margin:1vmin;
+    border-radius: 1rem;
+    font-size:7vmin;
+    color:red;
+    background-color: aqua;
+}
+#reset{
+    margin: 10vmin;
+    color: green;
+}
+.new{
+   color:green;
+}
+#dis{
+    height: 20vmin;
+}
+#win{
+   color:blue;
+   font-size: 6vmin;
+}
+.dis1{
+display: none;
+}
+.dis1{
+display: none;
+}
+.dis2{
+display: none;
+}
